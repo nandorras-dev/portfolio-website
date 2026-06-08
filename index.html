@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Nándor Ras, web designer and frontend developer.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Nándor Ras | Web Designer</title>
+  <script>
+    if (localStorage.getItem("theme") === "light") {
+      document.documentElement.classList.add("light");
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "Arial", "sans-serif"]
+          },
+          colors: {
+            accent: "#0066ff"
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-shell" aria-label="Main navigation">
+      <a href="#top" class="logo" aria-label="Nándor Ras home">NR<span>.</span></a>
+
+      <div class="nav-actions">
+        <div class="nav-links" id="nav-links">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light mode">
+          <svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg>
+        </button>
+        <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="eyebrow reveal">Independent designer · Based in Europe</p>
+      <h1 class="hero-title reveal">
+        Nándor Ras <span>|</span><br>
+        Web Designer<span class="accent-dot">.</span>
+      </h1>
+      <div class="hero-footer reveal">
+        <p>I create clear, considered digital experiences for ambitious brands and people.</p>
+        <a href="#work" class="primary-button">
+          View work
+          <span aria-hidden="true">↘</span>
+        </a>
+      </div>
+      <div class="scroll-note" aria-hidden="true"><span></span> Scroll to explore</div>
+    </section>
+
+    <section class="about section-shell" id="about">
+      <div class="section-label reveal"><span>01</span> About me</div>
+      <div class="about-grid">
+        <h2 class="section-title reveal">Design that feels<br><span>inevitable.</span></h2>
+        <div class="about-copy reveal">
+          <p class="lead">I turn complex ideas into thoughtful digital experiences that are simple to use and hard to forget.</p>
+          <p>My approach brings strategy, visual design, and frontend craft together. The result is work that looks sharp, communicates clearly, and performs beautifully across every screen.</p>
+          <div class="skill-list" aria-label="Skills">
+            <span>UI/UX</span>
+            <span>Web Design</span>
+            <span>Frontend Development</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="work section-shell" id="work">
+      <div class="section-heading reveal">
+        <div class="section-label"><span>02</span> Selected work</div>
+        <p>A selection of recent projects shaped around clarity, character, and measurable results.</p>
+      </div>
+
+      <div class="project-grid">
+        <a href="Portfolio/albertinaveenstra.nl-Redesign-FULL.png" class="project-card project-featured reveal" target="_blank" aria-label="View Albertina Veenstra redesign">
+          <div class="project-visual">
+            <img src="Portfolio/albertinaveenstra.nl-Redesign-1920x1080.png" alt="Albertina Veenstra website redesign" loading="lazy">
+            <span class="project-badge">Website redesign</span>
+          </div>
+          <div class="project-meta">
+            <div><span>01</span><h3>Albertina Veenstra</h3></div>
+            <p>Strategy · UI/UX · Web design</p>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+
+        <a href="Portfolio/capsulecrm.com-Redesign-FULL.png" class="project-card reveal" target="_blank" aria-label="View Capsule CRM redesign">
+          <div class="project-visual">
+            <img src="Portfolio/capsulecrm.com-Redesign-1920x1080.png" alt="Capsule CRM website redesign" loading="lazy">
+            <span class="project-badge">Website redesign</span>
+          </div>
+          <div class="project-meta">
+            <div><span>02</span><h3>Capsule CRM</h3></div>
+            <p>UI/UX · Web design</p>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+
+        <a href="Portfolio/en.blueclue.nl-Redesign-FULL.png" class="project-card reveal" target="_blank" aria-label="View BlueClue redesign">
+          <div class="project-visual">
+            <img src="Portfolio/en.blueclue.nl-Redesign-1920x1080.png" alt="BlueClue website redesign" loading="lazy">
+            <span class="project-badge">Website redesign</span>
+          </div>
+          <div class="project-meta">
+            <div><span>03</span><h3>BlueClue</h3></div>
+            <p>Strategy · UI/UX · Web design</p>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+
+        <a href="Portfolio/nandorras.com-FULL.png" class="project-card reveal" target="_blank" aria-label="View Nándor Ras portfolio website">
+          <div class="project-visual">
+            <img src="Portfolio/nandorras.com-1920x1080.png" alt="Nándor Ras portfolio website" loading="lazy">
+            <span class="project-badge">Portfolio website</span>
+          </div>
+          <div class="project-meta">
+            <div><span>04</span><h3>Nándor Ras</h3></div>
+            <p>Brand identity · UI/UX · Web design</p>
+            <span class="project-arrow">↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact section-shell" id="contact">
+      <div class="section-label reveal"><span>03</span> Get in touch</div>
+      <div class="contact-grid">
+        <div class="contact-intro reveal">
+          <h2 class="section-title">Have a project?<br><span>Let's make it real.</span></h2>
+          <p>Tell me a little about what you're building. I'll get back to you within two working days.</p>
+          <a href="mailto:hello@nandorras.com" class="email-link">hello@nandorras.com ↗</a>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="3" placeholder="A few words about your project..." required></textarea>
+          </label>
+          <button class="primary-button submit-button" type="submit">
+            Send inquiry <span aria-hidden="true">↗</span>
+          </button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section-shell">
+    <a href="#top" class="logo" aria-label="Back to top">NR<span>.</span></a>
+    <div class="social-links">
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+      <a href="https://www.behance.net/" target="_blank" rel="noreferrer">Behance ↗</a>
+    </div>
+    <p>© <span id="year"></span> Nándor Ras</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
